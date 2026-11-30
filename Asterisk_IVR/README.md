@@ -5,8 +5,8 @@ system developed as part of the EPICS health
 referral system.
 
 ## Project Status
-
-40% Functional Prototype Milestone
+Functional prototype completed. 
+Further development and advanced feature integration are planned.
 
 ## Technologies Used
 
